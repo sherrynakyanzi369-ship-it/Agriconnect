@@ -125,4 +125,4 @@ FARM/
 ## Notes
 
 - Uploaded files are stored in `public/uploads` (ignored by git). Serve them via a CDN/s3 in a larger production deployment.
-- For production, set `secure: true` on the session cookie (serve over HTTPS) and use a strong `SESSION_SECRET`.
+- For production, set `secure: true` on the Session cookie (serve over HTTPS) and use a Strong `SESSION_SECRET`.
